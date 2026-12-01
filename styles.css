@@ -42,3 +42,5 @@ section{scroll-margin-top:1.5rem}
 @media(max-width:640px){:root{font-size:17px}.container{width:calc(100% - 2rem)}main{padding-top:1.8rem}.site-header{padding:.9rem 0}nav{gap:.65rem 1rem}.site-header>.container{gap:.7rem}h1{font-size:2rem}.author-details{grid-template-columns:1fr;gap:.15rem}dd{margin-bottom:.8rem}.works{padding-left:1.3rem}.work{padding-left:.2rem}.intro{margin-bottom:2rem}}
 @media(max-width:360px){h1{font-size:1.65rem}}
 @media print{.site-header,nav,.skip-link{display:none}.container{width:100%;max-width:none}main{padding:0}body{font-size:11pt}h1{font-size:24pt}h2{font-size:17pt}.work{break-inside:avoid}a{color:inherit}footer{margin-top:1rem}}
+
+.legacy-link{display:none}.legacy-link:target{display:block;margin-top:2rem;padding:1rem;border:1px solid var(--line);background:#f7f9fa}

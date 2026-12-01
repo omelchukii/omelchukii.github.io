@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://omelchukii.github.io/sitemap.xml
+Sitemap: https://omelchukii.github.io/inzhenernye-raboty/sitemap.xml
